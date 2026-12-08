@@ -1,16 +1,16 @@
-name: gf180mcu-kianv-rv32ima-sv32
+name: kianv-soc
 version: 0.1.0
 spec: '0.3'
 kind: ip
 lang: sv
 identity:
-  slug: gf180mcu-kianv-rv32ima-sv32-tapeout-foreign
+  slug: kianv-soc-xirang-foreign
   display_name: KianV Sv32 Linux SoC
   summary: 'Hirosh Dabui''s KianV Linux SoC as taped out on GF180MCU: the RV32IMA Sv32 core with a UART, three SPI masters and an SDRAM controller, taken as a black box.'
   category: soc
   subcategories:
   - riscv
-  ip_family: kianriscv
+  ip_family: kianv
   integration_profile: []
   maturity: planned
 contract:
